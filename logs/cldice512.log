@@ -1,0 +1,53 @@
+[cldice512] fold 0: train 16 val 4
+'[WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。' thrown while requesting HEAD https://huggingface.co/smp-hub/resnet34.imagenet/resolve/7a57b34f723329ff020b3f8bc41771163c519d0c/config.json
+Retrying in 1s [Retry 1/5].
+D:\miniconda3\envs\one\lib\site-packages\segmentation_models_pytorch\encoders\__init__.py:136: UserWarning: Error loading resnet34 `imagenet` weights from Hugging Face Hub, trying loading from original url...
+  warnings.warn(message, UserWarning)
+D:\work_with_hermers\1\vessel_cldice\scripts\train.py:114: FutureWarning: `torch.cuda.amp.GradScaler(args...)` is deprecated. Please use `torch.amp.GradScaler('cuda', args...)` instead.
+  scaler = torch.cuda.amp.GradScaler()
+D:\work_with_hermers\1\vessel_cldice\scripts\train.py:123: FutureWarning: `torch.cuda.amp.autocast(args...)` is deprecated. Please use `torch.amp.autocast('cuda', args...)` instead.
+  with torch.cuda.amp.autocast():
+  f0 ep 20 loss 0.4637 dice512 0.7388 diceNat 0.8027
+  f0 ep 40 loss 0.4210 dice512 0.7651 diceNat 0.8176
+  f0 ep 60 loss 0.4021 dice512 0.7697 diceNat 0.8238
+  f0 ep 80 loss 0.3908 dice512 0.7725 diceNat 0.8278
+  f0 ep100 loss 0.3850 dice512 0.7651 diceNat 0.8289
+  fold0 OOF dice512 0.7651 | TTA 0.7675 | native 0.8289
+[cldice512] fold 1: train 16 val 4
+'[WinError 10054] 远程主机强迫关闭了一个现有的连接。' thrown while requesting HEAD https://huggingface.co/smp-hub/resnet34.imagenet/resolve/7a57b34f723329ff020b3f8bc41771163c519d0c/config.json
+Retrying in 1s [Retry 1/5].
+  f1 ep 20 loss 0.4195 dice512 0.7259 diceNat 0.7688
+  f1 ep 40 loss 0.3996 dice512 0.7088 diceNat 0.7661
+  f1 ep 60 loss 0.3795 dice512 0.7191 diceNat 0.7538
+  f1 ep 80 loss 0.3668 dice512 0.7029 diceNat 0.7516
+  f1 ep100 loss 0.3680 dice512 0.7071 diceNat 0.7525
+  fold1 OOF dice512 0.7071 | TTA 0.7119 | native 0.7525
+[cldice512] fold 2: train 16 val 4
+'[WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。' thrown while requesting HEAD https://huggingface.co/smp-hub/resnet34.imagenet/resolve/7a57b34f723329ff020b3f8bc41771163c519d0c/config.json
+Retrying in 1s [Retry 1/5].
+  f2 ep 20 loss 0.4495 dice512 0.6994 diceNat 0.7846
+  f2 ep 40 loss 0.4129 dice512 0.7429 diceNat 0.8122
+  f2 ep 60 loss 0.3897 dice512 0.7407 diceNat 0.8109
+  f2 ep 80 loss 0.3802 dice512 0.7384 diceNat 0.8131
+  f2 ep100 loss 0.3783 dice512 0.7391 diceNat 0.8135
+  fold2 OOF dice512 0.7391 | TTA 0.7399 | native 0.8135
+[cldice512] fold 3: train 16 val 4
+'[WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。' thrown while requesting HEAD https://huggingface.co/smp-hub/resnet34.imagenet/resolve/7a57b34f723329ff020b3f8bc41771163c519d0c/config.json
+Retrying in 1s [Retry 1/5].
+  f3 ep 20 loss 0.4406 dice512 0.7492 diceNat 0.7978
+  f3 ep 40 loss 0.4116 dice512 0.7680 diceNat 0.8050
+  f3 ep 60 loss 0.3998 dice512 0.7680 diceNat 0.7982
+  f3 ep 80 loss 0.3813 dice512 0.7704 diceNat 0.8110
+  f3 ep100 loss 0.3799 dice512 0.7746 diceNat 0.8082
+  fold3 OOF dice512 0.7746 | TTA 0.7757 | native 0.8082
+[cldice512] fold 4: train 16 val 4
+'[WinError 10060] 由于连接方在一段时间后没有正确答复或连接的主机没有反应，连接尝试失败。' thrown while requesting HEAD https://huggingface.co/smp-hub/resnet34.imagenet/resolve/7a57b34f723329ff020b3f8bc41771163c519d0c/config.json
+Retrying in 1s [Retry 1/5].
+  f4 ep 20 loss 0.4341 dice512 0.7314 diceNat 0.7835
+  f4 ep 40 loss 0.4087 dice512 0.7296 diceNat 0.7915
+  f4 ep 60 loss 0.3867 dice512 0.7025 diceNat 0.7683
+  f4 ep 80 loss 0.3799 dice512 0.7232 diceNat 0.7842
+  f4 ep100 loss 0.3746 dice512 0.7143 diceNat 0.7813
+  fold4 OOF dice512 0.7143 | TTA 0.7211 | native 0.7813
+
+[cldice512] MEAN OOF dice512 = 0.7401 | TTA 0.7432 | native 0.7969 | 2348s

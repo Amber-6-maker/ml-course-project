@@ -1,0 +1,16 @@
+# Large training artifacts (model weights + OOF probability caches)
+runs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Course data must not be redistributed
+data/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
